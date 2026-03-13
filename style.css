@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.container{
+    margin: 2rem 6rem;
+}
+
+.header-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-left: 20px;
+}
+
+.header-container .logo{
+    font-size: 25px;
+    font-weight: 700;
+    margin-left: 40px;
+    padding: 10px 0;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav ul li{
+    list-style: none;
+}
+
+.products{
+    margin: 2rem 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+}
+
+.products img{
+    width: 100%;
+    max-width: 250px;
+    align-self: center;
+}
+
+.products .card{
+    margin: 1rem 0;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: 0.2s;
+}
+
+.products .card:hover{
+    transform: translateY(-7px);
+}
+
+.products .card button{
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 10px;
+    transition: 0.2s;
+}
+
+.products .card button:hover{
+    background-color: transparent;
+    color: black;
+    border: solid black 1px;
+}
+
+/* From Uiverse.io by faxriddin20 */ 
+.button-container {
+  display: flex;
+  background-color: black;
+  width: 250px;
+  height: 40px;
+  align-items: center;
+  justify-content: space-around;
+  border-radius: 10px;
+}
+
+.button {
+  outline: 0 !important;
+  border: 0 !important;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  transition: all ease-in-out 0.3s;
+  cursor: pointer;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
+
+.icon {
+  font-size: 20px;
+}
